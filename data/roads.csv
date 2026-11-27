@@ -1,0 +1,11 @@
+from,to,km
+Depot,A,4
+Depot,B,7
+A,B,2
+A,C,5
+B,D,4
+C,D,2
+C,E,6
+D,E,3
+D,F,7
+E,F,2

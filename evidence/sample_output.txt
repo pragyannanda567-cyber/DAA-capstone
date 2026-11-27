@@ -1,0 +1,10 @@
+COURIEROPT | Delivery optimization
+Priority order: P009, P008, P006, P012, P010, P002, P011, P007, P001, P005, P004, P003
+Selected: P009, P008, P006, P012, P010, P002, P005
+Weight: 24 / 25 kg
+Optimal value: 469
+Depot distances: {'Depot': 0, 'A': 4, 'B': 6, 'C': 9, 'D': 10, 'E': 13, 'F': 15}
+Delivery order: Depot -> B -> D -> C -> E -> F -> Depot
+Road walk: Depot -> A -> B -> D -> C -> D -> E -> F -> E -> D -> B -> A -> Depot
+Distance: 34 km
+Median runtime (ms): {'Merge sort': 0.012228000002778572, 'Quick sort': 0.015461999993249265, 'Bubble sort': 0.013769999995361104, 'Knapsack': 0.04173099999604801, 'Dijkstra': 0.004948000011495424, 'Route (incl. Dijkstra)': 0.031206000002725887}

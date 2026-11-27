@@ -1,0 +1,9 @@
+test_dp (test_algorithms.Tests.test_dp) ... ok
+test_empty (test_algorithms.Tests.test_empty) ... ok
+test_route (test_algorithms.Tests.test_route) ... ok
+test_sort (test_algorithms.Tests.test_sort) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
